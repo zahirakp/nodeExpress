@@ -1,0 +1,44 @@
+{
+    "booking": [
+        {
+            "id": 1,
+            "hotel": "Sea View",
+            "price": 3000
+        },
+        {
+            "id": 2,
+            "hotel": "Hill Palace",
+            "price": 2500
+        },
+        {
+            "id": 3,
+            "hotel": "City Inn",
+            "price": 2000
+        },
+        {
+            "id": 4,
+            "hotel": "Lake Resort",
+            "price": 4200
+        },
+        {
+            "id": 5,
+            "hotel": "Green Stay",
+            "price": 1800
+        },
+        {
+            "id": 6,
+            "hotel": "Royal Plaza",
+            "price": 3500
+        },
+        {
+            "id": 7,
+            "hotel": "Palm Residency",
+            "price": 2800
+        },
+        {
+            "id": 8,
+            "hotel": "Sunrise Hotel",
+            "price": 2200
+        }
+    ]
+}
